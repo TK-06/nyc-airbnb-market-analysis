@@ -1,0 +1,7 @@
+catboost_info/
+reviews.csv
+reviews_detailed.csv
+User_reviews.txt
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
